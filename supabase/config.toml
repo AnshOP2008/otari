@@ -1,1 +1,9 @@
 project_id = "tewaraiooeywgdfvliiv"
+
+[auth]
+additional_redirect_urls = ["http://127.0.0.1:3218/auth/callback"]
+
+[auth.external.google]
+enabled = true
+client_id = "env(SUPABASE_AUTH_EXTERNAL_GOOGLE_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_EXTERNAL_GOOGLE_CLIENT_SECRET)"
